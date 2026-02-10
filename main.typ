@@ -31,7 +31,7 @@
     margin: 2.5cm,
     cite: "alphanumeric",
     bib: "ieee",
-    text-size: 12pt,
+    text-size: 11pt,
     line-spacing: 1em,
     par-spacing: 1.6em,
   )

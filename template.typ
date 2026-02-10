@@ -140,6 +140,7 @@
   #v(1.6em)
   
   #align(center)[
+    #set par(justify: false)
     #text(size: 20pt, weight: 700)[#title]
   
     #if subtitle != "" [
