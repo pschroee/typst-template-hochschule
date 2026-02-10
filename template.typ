@@ -206,7 +206,7 @@
     header: context {
       // Seiten von Anhang und Eidesstattlicher Erklärung ermitteln
       let anhang-page = locate(<anhang>).page()
-      let eides-page = locate(<eidesstaatliche-erklaerung>).page()
+      let eides-page = locate(<eidesstattliche-erklaerung>).page()
       let current = here().page()
   
       // Variable für die Überschrift, die wir anzeigen wollen
@@ -275,7 +275,7 @@
     title: none,   // eigene Überschrift, deshalb kein automatischer Titel
     depth: 2,      // bis Überschriftsebene 3 (===)
     indent: 1.5em, // Einrückung der Unterpunkte
-    target: selector(heading).before(<anhang>).or(selector(heading).after(<eidesstaatliche-erklaerung>))
+    target: selector(heading).before(<anhang>).or(selector(heading).after(<eidesstattliche-erklaerung>))
   )
   
   #pagebreak()
@@ -388,7 +388,7 @@
       title: none,   // eigene Überschrift, deshalb kein automatischer Titel
       depth: 2,      // bis Überschriftsebene 3 (===)
       indent: 1.5em, // Einrückung der Unterpunkte
-      target: selector(heading).after(<anhang>, inclusive: false).before(<eidesstaatliche-erklaerung>, inclusive: false),
+      target: selector(heading).after(<anhang>, inclusive: false).before(<eidesstattliche-erklaerung>, inclusive: false),
     )
     #pagebreak()
     
@@ -406,10 +406,10 @@
   
   #pagebreak(weak: true)
   #set heading(numbering: none)
-  = Eidesstaatliche Erklärung <eidesstaatliche-erklaerung>
+  = Eidesstattliche Erklärung <eidesstattliche-erklaerung>
   
   #if authors.len() <= 1 [
-    Hiermit erklären ich an Eides statt, dass ich die vorliegende Arbeit selbstständig und nur mit den angegebenen Hilfsmitteln angefertigt haben.
+    Hiermit erkläre ich an Eides statt, dass ich die vorliegende Arbeit selbstständig und nur mit den angegebenen Hilfsmitteln angefertigt habe.
   ] else [
     Hiermit erklären wir an Eides statt, dass wir die vorliegende Arbeit selbstständig und nur mit den angegebenen Hilfsmitteln angefertigt haben.
   ]
