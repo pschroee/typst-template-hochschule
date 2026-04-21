@@ -11,16 +11,16 @@
   thesis-type: "Hausarbeit", // kann auch Projektarbeit sein
   module: "Software Quality Management", // leer lassen ("") um den "Im Modul"-Block auf der Titelseite auszublenden
   authors: (
-    // Optionale Felder pro Author:
-    //   signature: "abbildungen/unterschrift.png"   -> Pfad zu Unterschrift-PNG (ohne: leere Unterschriftszeile)
-    //   signature-location: "Haren"                 -> Ort der Unterschrift (Default: "Haren")
-    //   signature-date: datetime(year: 2026, month: 1, day: 1)  -> abweichendes Datum (Default: submission-date)
-    (name: "Max Mustermann", matrikelnr: 123456),
-    (name: "Max Mustermann", matrikelnr: 123456),
-    (name: "Max Mustermann", matrikelnr: 123456),
-    (name: "Max Mustermann", matrikelnr: 123456),
-    (name: "Max Mustermann", matrikelnr: 123456),
-    (name: "Max Mustermann", matrikelnr: 123456),
+    // Optionale Felder pro Author (alles optional, Default: leere Unterschriftszeile):
+    //   signature: "abbildungen/unterschrift.png"            -> Pfad zu Unterschrift-PNG
+    //   signature-location: "Haren"                           -> Ort der Unterschrift
+    //   signature-date: datetime(year: 2026, month: 1, day: 1) -> abweichendes Datum (sonst submission-date)
+    (name: "Max Mustermann", matrikelnr: 123456, signature: "unterschriften/max mustermann.png", signature-location: "Osnabrück"),
+    (name: "Max Mustermann", matrikelnr: 123456, signature: "unterschriften/max mustermann.png", signature-location: "Berlin", signature-date: datetime(year: 2026, month: 4, day: 15)),
+    (name: "Max Mustermann", matrikelnr: 123456, signature: "unterschriften/max mustermann.png", signature-location: "Hamburg"),
+    (name: "Max Mustermann", matrikelnr: 123456, signature: "unterschriften/max mustermann.png", signature-location: "München"),
+    (name: "Max Mustermann", matrikelnr: 123456, signature: "unterschriften/max mustermann.png", signature-location: "Köln"),
+    (name: "Max Mustermann", matrikelnr: 123456, signature: "unterschriften/max mustermann.png", signature-location: "Bremen"),
   ),
   submission-date: datetime.today(), //datetime(year: 2000, month: 1, day: 1)
   professor: "Prof. Dr. Max Mustermann",

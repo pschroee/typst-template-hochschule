@@ -425,19 +425,32 @@
 
   #for author in authors [
     #let sig = author.at("signature", default: none)
-    #let sig-loc = author.at("signature-location", default: "Haren")
-    #let sig-date = author.at("signature-date", default: submission-date)
-    #v(1em)
-    #if sig != none [
-      #sig-loc, #sig-date.display("[day].[month].[year]") #h(1fr) #box(image(sig, height: 3em))
-      #v(-0.5em)
-    ] else [
-      #sig-loc, #sig-date.display("[day].[month].[year]")
-      #v(3.6em)
+    #let sig-loc = author.at("signature-location", default: none)
+    #let sig-date = author.at("signature-date", default: none)
+    // Wenn eine Signatur-PNG gesetzt ist, Ort/Datum sinnvoll vorbelegen
+    #let loc = if sig-loc != none { sig-loc } else if sig != none { "Haren" } else { none }
+    #let d = if sig-date != none { sig-date } else if sig != none { submission-date } else { none }
+    #let prefix = if loc != none and d != none {
+      loc + ", " + d.display("[day].[month].[year]")
+    } else if loc != none {
+      loc
+    } else if d != none {
+      d.display("[day].[month].[year]")
+    } else {
+      none
+    }
+    #block(breakable: false)[
+      #v(0.6em)
+      #if prefix != none or sig != none [
+        #if prefix != none [#prefix] #h(1fr) #if sig != none [#box(image(sig, height: 2.5em))]
+        #v(-0.5em)
+      ] else [
+        #v(3.2em)
+      ]
+      #line(length: 100%, stroke: 0.5pt)
+      #v(-1em)
+      Ort, Datum #h(1fr) #author.name
     ]
-    #line(length: 100%, stroke: 0.5pt)
-    #v(-1em)
-    Ort, Datum #h(1fr) #author.name
   ]
 ]
 
