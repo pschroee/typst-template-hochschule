@@ -28,6 +28,7 @@
   authors: (),
   professor: "Dozent bzw. Professor eintragen",
   submission-date: datetime.today(),
+  ki-disclaimer: true, // false: Hinweis zur Nutzung generativer KI in der Eidesstattlichen Erklärung ausblenden
   abstract: [],
   appendix: [],
   glossary: (),
@@ -416,7 +417,12 @@
   ] else [
     Hiermit erklären wir an Eides statt, dass wir die vorliegende Arbeit selbstständig und nur mit den angegebenen Hilfsmitteln angefertigt haben.
   ]
-  
+
+  #if ki-disclaimer [
+    #v(0.8em)
+    Zur Erstellung dieser Arbeit wurden unterstützend generative KI-Werkzeuge verwendet, etwa zur Recherche, Strukturierung und sprachlichen Überarbeitung. Die inhaltliche Verantwortung für die vorliegende Arbeit liegt allein bei der Autorenschaft. Alle von KI-Systemen erzeugten oder unterstützten Inhalte wurden kritisch geprüft, eigenständig überarbeitet und in den wissenschaftlichen Kontext eingeordnet. Die Einhaltung wissenschaftlicher Standards sowie die vollständige und korrekte Kennzeichnung aller verwendeten Quellen werden von der Autorenschaft selbst verantwortet.
+  ]
+
   #for author in authors [
     #let sig = author.at("signature", default: none)
     #let sig-loc = author.at("signature-location", default: "Haren")
