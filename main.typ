@@ -11,6 +11,10 @@
   thesis-type: "Hausarbeit", // kann auch Projektarbeit sein
   module: "Software Quality Management", // leer lassen ("") um den "Im Modul"-Block auf der Titelseite auszublenden
   authors: (
+    // Optionale Felder pro Author:
+    //   signature: "abbildungen/unterschrift.png"   -> Pfad zu Unterschrift-PNG (ohne: leere Unterschriftszeile)
+    //   signature-location: "Haren"                 -> Ort der Unterschrift (Default: "Haren")
+    //   signature-date: datetime(year: 2026, month: 1, day: 1)  -> abweichendes Datum (Default: submission-date)
     (name: "Max Mustermann", matrikelnr: 123456),
     (name: "Max Mustermann", matrikelnr: 123456),
     (name: "Max Mustermann", matrikelnr: 123456),

@@ -418,10 +418,20 @@
   ]
   
   #for author in authors [
-    #v(3.6em)
+    #let sig = author.at("signature", default: none)
+    #let sig-loc = author.at("signature-location", default: "Haren")
+    #let sig-date = author.at("signature-date", default: submission-date)
+    #v(1em)
+    #if sig != none [
+      #sig-loc, #sig-date.display("[day].[month].[year]") #h(1fr) #box(image(sig, height: 3em))
+      #v(-0.5em)
+    ] else [
+      #sig-loc, #sig-date.display("[day].[month].[year]")
+      #v(3.6em)
+    ]
     #line(length: 100%, stroke: 0.5pt)
     #v(-1em)
-    Ort, Datum #h(1fr) Unterschrift
+    Ort, Datum #h(1fr) #author.name
   ]
 ]
 
