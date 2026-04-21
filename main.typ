@@ -9,7 +9,7 @@
   subtitle: "Subtitel",
   lang: "de",
   thesis-type: "Hausarbeit", // kann auch Projektarbeit sein
-  module: "Software Quality Management",
+  module: "Software Quality Management", // leer lassen ("") um den "Im Modul"-Block auf der Titelseite auszublenden
   authors: (
     (name: "Max Mustermann", matrikelnr: 123456),
     (name: "Max Mustermann", matrikelnr: 123456),

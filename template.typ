@@ -158,14 +158,16 @@
     #v(2em)
   
     #text(size: 1.5em, weight: 700)[#thesis-type]
-  
+
     #v(1em)
-  
-    Im Modul \
-    #module
-  
-    #v(1em)
-  
+
+    #if module != "" [
+      Im Modul \
+      #module
+
+      #v(1em)
+    ]
+
     vorgelegt von
   
     #v(2em)
