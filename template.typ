@@ -9,8 +9,8 @@
   } else [
     #text
     #if extra != [] [
-      #parbreak()
-      #block(above: 0.5em, extra)
+      #linebreak()
+      #extra
     ]
   ]
 }
@@ -102,6 +102,8 @@
     in-outline.update(false)
   }
   #show figure.where(kind: raw): set figure(supplement: [Quellcode])
+  // Engeres Leading in Bildunterschriften (gilt fuer alle figure-Captions)
+  #show figure.caption: set par(leading: 0.85em)
   // #set raw(theme: "halcyon.tmTheme")
   // #show raw: it => block(
   //   fill: rgb("#1d2433"),
