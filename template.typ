@@ -3,9 +3,9 @@
 #import "@preview/zebraw:0.6.1": *
 
 #let in-outline = state("in-outline", false)
-#let flex-caption(text: [], extra: []) = context {
+#let flex-caption(text: [], extra: [], short: none) = context {
   if in-outline.get() {
-    text
+    if short != none { short } else { text }
   } else [
     #text
     #if extra != [] [
