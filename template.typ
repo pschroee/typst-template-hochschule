@@ -22,7 +22,7 @@
   lang: "de",
   faculty: "Fakultät für Ingenieurwissenschaften und Informatik",
   university: "Hochschule Osnabrück",
-  study-program: "Verteilte und Mobile Anwendungen",
+  study-program: "Master Informatik - Verteilte und Mobile Anwendungen",
   thesis-type: "Hausarbeit", // Kann auch Projektarbeit sein
   module: "",
   authors: (),
